@@ -22,6 +22,13 @@
   email: ravinder@example.com
   image: /team//images/placeholder.jpg
 
+- name: Abhishek Kumar
+  position: Junior Research Fellow
+  group: Staff
+  department: Department of Aerospace Engineering
+  email: ravinder@example.com
+  image: /team//images/placeholder.jpg
+
 - name: Shiv Narayan Pandey
   position: Project Technician
   group: Staff
