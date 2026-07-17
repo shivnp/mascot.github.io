@@ -1,0 +1,33 @@
+<div class="team-card">
+
+    <img src="{{ site.baseurl }}{{ member.image }}" alt="{{ member.name }}">
+
+    <h3>{{ member.name }}</h3>
+
+    <h4>{{ member.position }}</h4>
+
+    <p>{{ member.department }}</p>
+
+    {% if member.email %}
+    <a href="mailto:{{ member.email }}">
+        {{ member.email }}
+    </a>
+    {% endif %}
+
+    <div class="social">
+
+        {% if member.website %}
+        <a href="{{ member.website }}">Website</a>
+        {% endif %}
+
+        {% if member.linkedin %}
+        <a href="{{ member.linkedin }}">LinkedIn</a>
+        {% endif %}
+
+        {% if member.scholar %}
+        <a href="{{ member.scholar }}">Scholar</a>
+        {% endif %}
+
+    </div>
+
+</div>

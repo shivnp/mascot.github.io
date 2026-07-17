@@ -1,0 +1,30 @@
+- name: Dr. Dipak Kumar Giri
+  position: Professor
+  group: Faculty
+  department: Department of Aerospace Engineering
+  email: dipak@example.com
+  image: /team/images/Giridk.png
+  website: https://example.com
+  scholar:
+  linkedin:
+
+- name: Nitika
+  position: PhD Scholar
+  group: PhD
+  department: Department of Aerospace Engineering
+  email: nitika@example.com
+  image: /team//images/placeholder-f.jpg
+
+- name: Ravinder Kumar
+  position: Junior Research Fellow
+  group: Staff
+  department: Department of Aerospace Engineering
+  email: ravinder@example.com
+  image: /team//images/placeholder.jpg
+
+- name: Shiv Narayan Pandey
+  position: Project Technician
+  group: Staff
+  department: Department of Aerospace Engineering
+  email: shiv@example.com
+  image: /team/images/shivnp.jpg
