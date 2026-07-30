@@ -6,9 +6,157 @@
 </description>
     <link>http://localhost:4000/mascot.github.io/</link>
     <atom:link href="http://localhost:4000/mascot.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 17 Jul 2026 13:25:58 +0530</pubDate>
-    <lastBuildDate>Fri, 17 Jul 2026 13:25:58 +0530</lastBuildDate>
+    <pubDate>Thu, 30 Jul 2026 15:30:20 +0530</pubDate>
+    <lastBuildDate>Thu, 30 Jul 2026 15:30:20 +0530</lastBuildDate>
     <generator>Jekyll v4.4.1</generator>
+    
+      <item>
+        <title>Robotic Arm Manupulator</title>
+        <description>
+</description>
+        <pubDate>Thu, 30 Jul 2026 00:00:00 +0530</pubDate>
+        <link>http://localhost:4000/mascot.github.io/robotic-arm/</link>
+        <guid isPermaLink="true">http://localhost:4000/mascot.github.io/robotic-arm/</guid>
+        
+        
+      </item>
+    
+      <item>
+        <title>Power Distribution Board Design</title>
+        <description>&lt;h1 id=&quot;objective&quot;&gt;Objective&lt;/h1&gt;
+
+&lt;p&gt;Design a custom power distribution board for the MASCOT platform.&lt;/p&gt;
+
+&lt;h2 id=&quot;components&quot;&gt;Components&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;XT60 Input&lt;/li&gt;
+  &lt;li&gt;40A Fuse&lt;/li&gt;
+  &lt;li&gt;5V Buck Converter&lt;/li&gt;
+  &lt;li&gt;12V Buck Converter&lt;/li&gt;
+  &lt;li&gt;MOSFET Switches&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;current-progress&quot;&gt;Current Progress&lt;/h2&gt;
+
+&lt;p&gt;PCB schematic completed.&lt;/p&gt;
+
+&lt;h2 id=&quot;next-step&quot;&gt;Next Step&lt;/h2&gt;
+
+&lt;p&gt;PCB fabrication.&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;
+    &lt;p&gt;System Components
+Component
+Quantity
+Description
+Thrusters (Blowers)
+2
+Provide directional thrust
+Reaction Wheel Motor
+1
+Tarot TL96020 5008 340KV BLDC motor
+Servo Motors (MG90S)
+16
+Mechanical actuation
+ESC
+1
+Motor speed control
+Raspberry Pi
+1
+High-level processing
+Arduino Mega
+1
+Sensor and actuator control
+TFT Display
+1
+User interface
+Sensors
+Multiple
+Motion and orientation sensing
+PCA9685 Servo Driver
+1
+16-channel servo controller
+LiPo Batteries
+4
+Power source&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Power System Design
+4.1 Battery Configuration
+The selected battery configuration uses four identical lithium polymer batteries:
+Battery Type: 2S LiPo
+Voltage per battery: 7.4V
+Capacity per battery: 2200mAh
+Discharge Rating: 45C
+Connection Method
+Two batteries connected in series
+Another two batteries connected in series
+Both series groups connected in parallel
+Final Output
+Total Voltage: 14.8V (4S)
+Total Capacity: 4400mAh
+High current capability
+Improved CG balancing&lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;Current Measurement and Real Testing
+Real-time current measurements were performed to determine actual system power requirements.
+5.1 Thruster Current Test
+Measured Current:
+Total blower current: 8.19A
+Power Calculation:
+P=V×IP = V \times IP=V×I
+P=V×IP = V \times IP=V×I
+P=14.8×8.19≈121WP = 14.8 \times 8.19 \approx 121WP=14.8×8.19≈121W
+5.2 Reaction Wheel Test
+Measured Current:
+Startup current: approximately 6.2A
+Steady-state current significantly lower after stabilization
+Power:
+P=14.8×6.2≈92WP = 14.8 \times 6.2 \approx 92WP=14.8×6.2≈92W
+5.3 Servo and Electronics Load
+Estimated load values:
+Component
+Estimated Power
+16 Servo Motors
+20W
+Raspberry Pi
+5W
+Arduino + TFT + Sensors
+5W&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;Total Power Consumption
+Component
+Power
+Thrusters
+121W
+Reaction Wheel
+92W
+Servo System
+20W
+Electronics
+10W
+Total Estimated Power
+243W&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Runtime Estimation
+Battery energy:
+Energy=Voltage×CapacityEnergy = Voltage \times CapacityEnergy=Voltage×Capacity
+E=V×AhE = V \times AhE=V×Ah
+E=14.8×4.4≈65WhE = 14.8 \times 4.4 \approx 65WhE=14.8×4.4≈65Wh
+Estimated runtime:
+Runtime=EnergyPowerRuntime = \frac{Energy}{Power}Runtime=PowerEnergy​
+t=EPt = \frac{E}{P}t=PE​
+Runtime=65243≈0.26 hoursRuntime = \frac{65}{243} \approx 0.26 \text{ hours}Runtime=24365​≈0.26 hours ≈15 minutes\approx 15 \text{ minutes}≈15 minutes
+The achieved runtime satisfies the intended design objective.&lt;/li&gt;
+&lt;/ol&gt;
+</description>
+        <pubDate>Thu, 30 Jul 2026 00:00:00 +0530</pubDate>
+        <link>http://localhost:4000/mascot.github.io/blog/2026/07/PDB</link>
+        <guid isPermaLink="true">http://localhost:4000/mascot.github.io/blog/2026/07/PDB</guid>
+        
+        
+      </item>
     
   </channel>
 </rss>

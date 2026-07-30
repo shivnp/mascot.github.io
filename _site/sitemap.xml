@@ -1,12 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
+    
+    <url>
+      <loc>http://localhost:4000/robotic-arm/</loc>
+      
+        <lastmod>2026-07-30T00:00:00+05:30</lastmod>
+      
+      
+        <changefreq>monthly</changefreq>
+      
+      
+        <priority>0.5</priority>
+      
+    </url>
+    
+  
+    
+    <url>
+      <loc>http://localhost:4000/blog/2026/07/PDB</loc>
+      
+        <lastmod>2026-07-30T00:00:00+05:30</lastmod>
+      
+      
+        <changefreq>monthly</changefreq>
+      
+      
+        <priority>0.5</priority>
+      
+    </url>
+    
+  
   
     
     <url>
       <loc>http://localhost:4000/about/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
+      
+      
+        <changefreq>monthly</changefreq>
+      
+      
+        <priority>0.3</priority>
+      
+    </url>
+    
+  
+    
+    <url>
+      <loc>http://localhost:4000/blog/</loc>
+      
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -21,7 +66,7 @@
     <url>
       <loc>http://localhost:4000/contact/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -36,7 +81,7 @@
     <url>
       <loc>http://localhost:4000/feed.xml</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -51,7 +96,7 @@
     <url>
       <loc>http://localhost:4000/home</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -66,7 +111,7 @@
     <url>
       <loc>http://localhost:4000/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -81,7 +126,7 @@
     <url>
       <loc>http://localhost:4000/css/main.css</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -96,7 +141,7 @@
     <url>
       <loc>http://localhost:4000/news/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -111,7 +156,7 @@
     <url>
       <loc>http://localhost:4000/projects/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -126,7 +171,7 @@
     <url>
       <loc>http://localhost:4000/research/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -143,7 +188,7 @@
     <url>
       <loc>http://localhost:4000/team/</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>
@@ -158,7 +203,7 @@
     <url>
       <loc>http://localhost:4000/css/main.css.map</loc>
       
-        <lastmod>2026-07-17T13:25:58+05:30</lastmod>
+        <lastmod>2026-07-30T15:30:20+05:30</lastmod>
       
       
         <changefreq>monthly</changefreq>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Power Distribution Board Design</title>
+  <meta name="description" content="Objective">
+  <link rel="shortcut icon" type="image/png" href="/mascot.github.io/images/icon.png">
+  <link rel="stylesheet" href="/mascot.github.io/css/main.css">
+  <link rel="canonical" href="http://localhost:4000/mascot.github.io/blog/2026/07/PDB">
+  <link rel="alternate" type="application/rss+xml" title="MASCOT" href="http://localhost:4000/mascot.github.io/feed.xml" />
+<link rel='stylesheet' id='open-sans-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C300%2C400%2C600&#038;subset=latin%2Clatin-ext&#038;ver=4.2.4' type='text/css' media='all' />
+<link href='https://fonts.googleapis.com/css?family=Titillium+Web:600italic,600,400,400italic' rel='stylesheet' type='text/css'>
+</head>
+
+
+  <body>
+
+    <header class="site-header">
+
+  <div class="wrapper">
+
+    <a class="site-title" href="/mascot.github.io/">MASCOT</a>
+
+
+    <nav class="site-nav">
+
+      <a href="#" class="menu-icon menu.open">
+        <svg viewBox="0 0 18 15">
+          <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+          <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+          <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+        </svg>
+      </a>  
+
+    <div class="trigger"><h1>Navigation</h1>
+
+ 		<ul class="menu">
+
+    
+    
+     <li><a href="/mascot.github.io/" class="page-link">Home</a>
+    
+    </li>
+    
+    
+     <li><a href="/mascot.github.io/research/" class="page-link">Research</a>
+    
+    </li>
+    
+    
+     <li><a href="/mascot.github.io/blog/" class="page-link">Development Log</a>
+    
+    </li>
+    
+    
+     <li><a href="/mascot.github.io/team/" class="page-link">TEAM</a>
+    
+    </li>
+    
+    
+     <li><a href="/mascot.github.io/news/" class="page-link">News</a>
+    
+    </li>
+    
+    
+     <li><a href="/mascot.github.io/contact/" class="page-link">Contact</a>
+    
+    </li>
+    
+</ul>
+
+
+     </div>  
+    </nav>
+
+  </div>
+
+</header>
+
+
+    <div class="page-content">
+      <div class="wrapper">
+        <div class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">Power Distribution Board Design</h1>
+    <p class="post-meta">Posted on July 30, 2026   
+
+  in
+  
+
+
+</p>
+  </header>
+
+  <article class="post-content">
+    <h1 id="objective">Objective</h1>
+
+<p>Design a custom power distribution board for the MASCOT platform.</p>
+
+<h2 id="components">Components</h2>
+
+<ul>
+  <li>XT60 Input</li>
+  <li>40A Fuse</li>
+  <li>5V Buck Converter</li>
+  <li>12V Buck Converter</li>
+  <li>MOSFET Switches</li>
+</ul>
+
+<h2 id="current-progress">Current Progress</h2>
+
+<p>PCB schematic completed.</p>
+
+<h2 id="next-step">Next Step</h2>
+
+<p>PCB fabrication.</p>
+<ol>
+  <li>
+    <p>System Components
+Component
+Quantity
+Description
+Thrusters (Blowers)
+2
+Provide directional thrust
+Reaction Wheel Motor
+1
+Tarot TL96020 5008 340KV BLDC motor
+Servo Motors (MG90S)
+16
+Mechanical actuation
+ESC
+1
+Motor speed control
+Raspberry Pi
+1
+High-level processing
+Arduino Mega
+1
+Sensor and actuator control
+TFT Display
+1
+User interface
+Sensors
+Multiple
+Motion and orientation sensing
+PCA9685 Servo Driver
+1
+16-channel servo controller
+LiPo Batteries
+4
+Power source</p>
+  </li>
+  <li>Power System Design
+4.1 Battery Configuration
+The selected battery configuration uses four identical lithium polymer batteries:
+Battery Type: 2S LiPo
+Voltage per battery: 7.4V
+Capacity per battery: 2200mAh
+Discharge Rating: 45C
+Connection Method
+Two batteries connected in series
+Another two batteries connected in series
+Both series groups connected in parallel
+Final Output
+Total Voltage: 14.8V (4S)
+Total Capacity: 4400mAh
+High current capability
+Improved CG balancing</li>
+  <li>
+    <p>Current Measurement and Real Testing
+Real-time current measurements were performed to determine actual system power requirements.
+5.1 Thruster Current Test
+Measured Current:
+Total blower current: 8.19A
+Power Calculation:
+P=V×IP = V \times IP=V×I
+P=V×IP = V \times IP=V×I
+P=14.8×8.19≈121WP = 14.8 \times 8.19 \approx 121WP=14.8×8.19≈121W
+5.2 Reaction Wheel Test
+Measured Current:
+Startup current: approximately 6.2A
+Steady-state current significantly lower after stabilization
+Power:
+P=14.8×6.2≈92WP = 14.8 \times 6.2 \approx 92WP=14.8×6.2≈92W
+5.3 Servo and Electronics Load
+Estimated load values:
+Component
+Estimated Power
+16 Servo Motors
+20W
+Raspberry Pi
+5W
+Arduino + TFT + Sensors
+5W</p>
+  </li>
+  <li>
+    <p>Total Power Consumption
+Component
+Power
+Thrusters
+121W
+Reaction Wheel
+92W
+Servo System
+20W
+Electronics
+10W
+Total Estimated Power
+243W</p>
+  </li>
+  <li>Runtime Estimation
+Battery energy:
+Energy=Voltage×CapacityEnergy = Voltage \times CapacityEnergy=Voltage×Capacity
+E=V×AhE = V \times AhE=V×Ah
+E=14.8×4.4≈65WhE = 14.8 \times 4.4 \approx 65WhE=14.8×4.4≈65Wh
+Estimated runtime:
+Runtime=EnergyPowerRuntime = \frac{Energy}{Power}Runtime=PowerEnergy​
+t=EPt = \frac{E}{P}t=PE​
+Runtime=65243≈0.26 hoursRuntime = \frac{65}{243} \approx 0.26 \text{ hours}Runtime=24365​≈0.26 hours ≈15 minutes\approx 15 \text{ minutes}≈15 minutes
+The achieved runtime satisfies the intended design objective.</li>
+</ol>
+
+  </article>
+
+</div>
+
+      </div>
+    </div>
+
+    <footer class="site-footer">
+
+  <div class="wrapper">
+
+<!--     <h2 class="footer-heading">MASCOT</h2> -->
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col  footer-col-1">
+        <ul class="contact-list">
+          <li><strong>MASCOT</strong></li>
+          <li><a href="mailto:shivnp@iitk.ac.in">shivnp@iitk.ac.in</a></li>
+          <li><a href="mailto:narayan5459@gmail.com">narayan5459@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col  footer-col-2">
+        <ul class="social-media-list">
+          
+          <li>
+              <span class="icon  icon--github">
+                <svg viewBox="0 0 16 16">
+                  <path fill="#828282" d="M7.999,0.431c-4.285,0-7.76,3.474-7.76,7.761 c0,3.428,2.223,6.337,5.307,7.363c0.388,0.071,0.53-0.168,0.53-0.374c0-0.184-0.007-0.672-0.01-1.32 c-2.159,0.469-2.614-1.04-2.614-1.04c-0.353-0.896-0.862-1.135-0.862-1.135c-0.705-0.481,0.053-0.472,0.053-0.472 c0.779,0.055,1.189,0.8,1.189,0.8c0.692,1.186,1.816,0.843,2.258,0.645c0.071-0.502,0.271-0.843,0.493-1.037 C4.86,11.425,3.049,10.76,3.049,7.786c0-0.847,0.302-1.54,0.799-2.082C3.768,5.507,3.501,4.718,3.924,3.65 c0,0,0.652-0.209,2.134,0.796C6.677,4.273,7.34,4.187,8,4.184c0.659,0.003,1.323,0.089,1.943,0.261 c1.482-1.004,2.132-0.796,2.132-0.796c0.423,1.068,0.157,1.857,0.077,2.054c0.497,0.542,0.798,1.235,0.798,2.082 c0,2.981-1.814,3.637-3.543,3.829c0.279,0.24,0.527,0.713,0.527,1.437c0,1.037-0.01,1.874-0.01,2.129 c0,0.208,0.14,0.449,0.534,0.373c3.081-1.028,5.302-3.935,5.302-7.362C15.76,3.906,12.285,0.431,7.999,0.431z"/>
+                </svg>
+              </span>
+            <a href="https://github.com/shivnp">
+              <span class="username">shivnp</span>
+            </a>
+          </li>
+          
+
+          
+
+          
+
+
+          
+          </svg>
+        </ul>
+      </div>
+
+      <div class="footer-col  footer-col-3">
+         <p class="text">
+Space Dynamics and Flight Control Laboratory Lab Set up by Prof. Dipak kumar Giri, Department of Aerospace Engineering, IIT Kanpur.
+ 
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+  </body>
+
+</html>
