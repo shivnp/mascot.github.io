@@ -27,10 +27,6 @@ permalink: /blog/
 {{ post.date | date: "%d %B %Y" }}
 </p>
 
-<p>
-{{ post.excerpt }}
-</p>
-
 <hr>
 
 </article>
